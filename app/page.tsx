@@ -46,7 +46,9 @@ export default function Home() {
         <p className="eyebrow dark">THE ART OF PRESERVING FEELINGS</p>
         <h2>Not just photographs.<br/><em>Forever memories.</em></h2>
         <p className="intro-copy">From the quiet glances to the grand celebrations, we capture the emotion behind every frame — naturally, beautifully, forever.</p>
-      </section>
+      </section><p className="eyebrow dark">FOUNDED BY</p>
+<h3>Dhruv Sapate</h3>
+<p>Founder & Creative Photographer</p>
 
       <section className="work section" id="work">
         <div className="section-head"><div><p className="eyebrow dark">SELECTED STORIES</p><h2>Frames that <em>feel.</em></h2></div><p>Every love story has its own light.<br/>Here’s where yours begins.</p></div>
@@ -83,7 +85,4 @@ export default function Home() {
 
       <footer><a className="brand footer-brand" href="#home"><span className="brand-mark">F<span>&</span>F</span><span>FRAME & FOREVER<small>STUDIO</small></span></a><p>REAL MOMENTS. TIMELESS FRAMES.</p><a href="#booking">BOOK YOUR DATE ↗</a><small>© {new Date().getFullYear()} Frame & Forever Studio. All rights reserved.</small></footer>
     </main>
-  );<p className="eyebrow dark">FOUNDED BY</p>
-<h3>Dhruv Sapate</h3>
-<p>Founder & Creative Photographer</p>
-}
+  
