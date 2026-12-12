@@ -83,5 +83,7 @@ export default function Home() {
 
       <footer><a className="brand footer-brand" href="#home"><span className="brand-mark">F<span>&</span>F</span><span>FRAME & FOREVER<small>STUDIO</small></span></a><p>REAL MOMENTS. TIMELESS FRAMES.</p><a href="#booking">BOOK YOUR DATE ↗</a><small>© {new Date().getFullYear()} Frame & Forever Studio. All rights reserved.</small></footer>
     </main>
-  );
+  );<p className="eyebrow dark">FOUNDED BY</p>
+<h3>Dhruv Sapate</h3>
+<p>Founder & Creative Photographer</p>
 }
